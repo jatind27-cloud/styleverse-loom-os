@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 18%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 18%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 18%;
+    --primary: 19 89% 54%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 18%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 42%;
+    --accent: 0 0% 96%;
+    --accent-foreground: 0 0% 18%;
+    --destructive: 350 63% 54%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 90%;
+    --input: 0 0% 90%;
+    --ring: 19 89% 54%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-white text-pwc-charcoal antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "tnum";
+  }
+
+  ::selection {
+    background: #f26b21;
+    color: #fff;
+  }
+}
+
+@layer utilities {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  .label-xs {
+    @apply text-[10px] font-semibold uppercase tracking-[0.14em] text-pwc-slate/70;
+  }
+  .label-sm {
+    @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-pwc-slate/80;
+  }
+  .grid-paper {
+    background-image: linear-gradient(rgba(45, 45, 45, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(45, 45, 45, 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: rgba(45, 45, 45, 0.18);
+    border-radius: 999px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+.loom-gradient {
+  background: radial-gradient(1200px 600px at 12% -10%, rgba(242, 107, 33, 0.16), transparent 60%),
+    radial-gradient(900px 520px at 92% 4%, rgba(31, 53, 82, 0.18), transparent 62%), #1a1a1a;
+}
